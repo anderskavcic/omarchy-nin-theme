@@ -1,4 +1,4 @@
-# NIN Theme
+# Omarchy NIN Theme
 
 Dark OLED black and lavender/purple theme for **Omarchy 4**, featuring a high-contrast light
 purple terminal selection highlight (`#b997e3` background with `#000000` text).
@@ -10,7 +10,7 @@ purple terminal selection highlight (`#b997e3` background with `#000000` text).
 ## Install
 
 ```sh
-omarchy theme install https://github.com/anderskavcic/nin-theme.git
+omarchy theme install https://github.com/anderskavcic/omarchy-nin-theme.git
 ```
 
 ## Palette Highlights
