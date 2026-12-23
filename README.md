@@ -1,7 +1,9 @@
 # Omarchy NIN Theme
 
-Dark OLED black and lavender/purple theme for **Omarchy 4**, featuring a high-contrast light
-purple terminal selection highlight (`#b997e3` background with `#000000` text).
+Dark OLED black and lavender/purple theme for **Omarchy 4**, inspired by a real Nine Inch Nails
+live concert LED backdrop — featuring a custom abandoned-studio wallpaper, matching dark purple
+window bars (`#29243d`), and a high-contrast light purple terminal selection highlight (`#b997e3`
+background with `#000000` text).
 
 ![NIN Theme — Desktop](preview.jpg)
 
@@ -18,6 +20,7 @@ omarchy theme install https://github.com/anderskavcic/omarchy-nin-theme.git
 | Role | Hex |
 |---|---|
 | Background | `#000000` |
+| Window bar / Surface | `#29243d` |
 | Foreground | `#CFB4DF` |
 | Accent | `#7c73b2` |
 | Selection background | `#b997e3` |
@@ -30,5 +33,5 @@ Validated with `omarchy agent look theme` (`problems: none`).
 
 - [`colors.toml`](colors.toml) — complete Omarchy 4 palette (generates all app themes cleanly)
 - [`backgrounds/7-nin-studio-final.jpg`](backgrounds/7-nin-studio-final.jpg) — custom abandoned-studio NIИ wallpaper (`1920x1080`)
-- [`preview.jpg`](preview.jpg) — empty desktop preview screenshot
+- [`preview.jpg`](preview.jpg) — primary theme preview screenshot (desktop + floating `btop`)
 - [`screenshot-apps.jpg`](screenshot-apps.jpg) — `btop` and Files screenshot
