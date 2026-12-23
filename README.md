@@ -9,6 +9,8 @@ background with `#000000` text).
 
 ![NIN Theme — btop & Files](screenshot-apps.jpg)
 
+![NIN Theme — Wallpaper](screenshot-desktop.jpg)
+
 ## Install
 
 ```sh
@@ -35,3 +37,4 @@ Validated with `omarchy agent look theme` (`problems: none`).
 - [`backgrounds/7-nin-studio-final.jpg`](backgrounds/7-nin-studio-final.jpg) — custom abandoned-studio NIИ wallpaper (`1920x1080`)
 - [`preview.jpg`](preview.jpg) — primary theme preview screenshot (desktop + floating `btop`)
 - [`screenshot-apps.jpg`](screenshot-apps.jpg) — `btop` and Files screenshot
+- [`screenshot-desktop.jpg`](screenshot-desktop.jpg) — empty desktop wallpaper screenshot
