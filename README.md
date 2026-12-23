@@ -1,9 +1,10 @@
 # Omarchy NIN Theme
 
 Dark OLED black and lavender/purple theme for **Omarchy 4**, inspired by a real Nine Inch Nails
-live concert LED backdrop — featuring a custom abandoned-studio wallpaper, matching dark purple
-window bars (`#29243d`), and a high-contrast light purple terminal selection highlight (`#b997e3`
-background with `#000000` text).
+live concert LED backdrop — featuring a custom abandoned-studio wallpaper (environment inspired by
+a photograph from [UrbexLens](https://www.urbexlens.com/)), matching dark purple window bars
+(`#29243d`), and a high-contrast light purple terminal selection highlight (`#b997e3` background
+with `#000000` text).
 
 ![NIN Theme — Desktop](preview.jpg)
 
